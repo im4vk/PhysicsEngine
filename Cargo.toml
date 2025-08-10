@@ -1,0 +1,20 @@
+[package]
+name = "simple_physics_engine"
+version = "0.1.0"
+edition = "2021"
+authors = ["Your Name <your.email@example.com>"]
+description = "A simple 2D physics engine built from scratch in Rust"
+license = "MIT"
+
+[dependencies]
+nalgebra = "0.32"
+macroquad = "0.4"
+rand = "0.8"
+
+[[bin]]
+name = "demo"
+path = "src/main.rs"
+
+[lib]
+name = "simple_physics_engine"
+path = "src/lib.rs"
